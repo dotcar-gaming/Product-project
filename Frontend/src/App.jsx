@@ -6,6 +6,7 @@ import Admin from './pages/Admin'
 const App = () => {
   return (
     <Routes>
+      <Route path='/' element={<Products />} />
       <Route path='/products' element={<Products />} />
       <Route path='/admin' element={<Admin />} />
     </Routes>
