@@ -43,7 +43,7 @@ const Admin = () => {
 
     try {
       await axios.post(
-        "http://localhost:3000/create-product",
+        "https://product-project-backend-jz1j.onrender.com/create-product",
         data
       );
 

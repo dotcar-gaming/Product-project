@@ -6,7 +6,7 @@ const Products = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:3000/products")
+      .get("https://product-project-backend-jz1j.onrender.com/products")
       .then((res) => {
         setProducts(res.data.products);
       })
